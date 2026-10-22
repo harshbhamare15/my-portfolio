@@ -7,14 +7,15 @@ export default function Hero() {
     <section className="max-w-2xl mx-auto px-6 py-15">
       <div className="flex items-start justify-between gap-3">
         <div className="flex-1">
-          <h1 className="text-3xl sm:text-6xl font-extrabold text-black leading-none tracking-tight mb-4">
-            Hi, I&apos;m Harsh👋
+          <h1 className="text-3xl sm:text-6xl tracking-tight leading-none mb-4">
+            <span className="font-light text-gray-500">Hi, I&apos;m </span>
+            <span className="font-extrabold text-black">Harsh</span>
           </h1>
           <p
-            className={`${inter.className} text-sm sm:text-xl text-black font-normal leading-relaxed`}
+            className={`${inter.className}  text-xs sm:text-lg text-black font-normal leading-relaxed`}
           >
-            Frontend Developer focused on creating sleek, responsive, and user
-            friendly web applications. Looking for Opportunities.
+            Co-Founder @ Amrivana | Frontend Developer building sleek,
+            responsive web apps. Open to new opportunities.
           </p>
         </div>
         <div className="flex-shrink-0 w-20 h-20 sm:w-30 sm:h-30 rounded-full bg-gray-100 overflow-hidden border border-gray-200 mt-2">
