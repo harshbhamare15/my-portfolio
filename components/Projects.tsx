@@ -53,15 +53,14 @@ const projects: Project[] = [
         <span className="text-black underline">
           task management web application
         </span>{" "}
-        that enables users to easily add, edit, and delete tasks in an organized
-        manner. The app is designed with a clean and user-friendly interface,
-        ensuring a smooth and intuitive experience for users of all levels. It
-        helps users stay productive by managing their daily tasks effectively,
-        providing a seamless workflow and a clutter-free environment for better
-        focus and task tracking.
+        that allows users to easily add, edit, and delete tasks in an organized
+        manner. It features a clean and user-friendly interface, providing a
+        smooth and intuitive experience. The application helps users stay
+        productive by managing daily tasks effectively, ensuring a seamless
+        workflow, better organization, and improved focus.
       </>
     ),
-    tags: ["JavaScript", "React", "Tailwind CSS"],
+    tags: ["React", "JavaScript", "Tailwind CSS", "Task Management", "Web App"],
     sourceUrl: "https://github.com/harshbhamare15/TodoList",
     image: todolistImg.src,
   },
@@ -92,13 +91,13 @@ const projects: Project[] = [
       <>
         A modern{" "}
         <span className="text-black underline">
-          Spotify-inspired music streaming interface
+          Spotify-inspired music streaming web application
         </span>{" "}
-        that offers playlist management, interactive controls, and a clean,
-        responsive layout. It is designed to provide a smooth and user-friendly
-        experience, allowing users to easily browse, manage, and play music. The
-        interface ensures seamless navigation and an engaging design, making
-        music interaction simple and enjoyable across different devices.
+        that offers playlist management, interactive music controls, and a
+        clean, responsive interface. It provides a smooth and user-friendly
+        experience, allowing users to easily browse, organize, and play music.
+        The application ensures seamless navigation and an engaging design,
+        making music streaming simple and enjoyable across different devices.
       </>
     ),
     tags: ["HTML", "CSS", "JavaScript"],
