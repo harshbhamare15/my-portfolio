@@ -46,7 +46,7 @@ const projects: Project[] = [
   },
   {
     title: "TodoList",
-    period: "February 2024 - March 2024",
+    period: "August 2025",
     description: (
       <>
         A simple and efficient{" "}
@@ -66,7 +66,7 @@ const projects: Project[] = [
   },
   {
     title: "Reaction-Speed-Tester",
-    period: "February 2024 - March 2024",
+    period: "June 2025",
     description: (
       <>
         A fun and{" "}
@@ -86,7 +86,7 @@ const projects: Project[] = [
   },
   {
     title: "Spotify-Clone",
-    period: "February 2024 - March 2024",
+    period: "April 2025",
     description: (
       <>
         A modern{" "}

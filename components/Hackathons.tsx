@@ -40,7 +40,7 @@ const hackathons: Hackathon[] = [
     period: "May 24th - May 26th, 2025",
     location: "Vadodara, India",
     description:
-      "Participated in an AI-powered product innovation challenge in 2024, focusing on developing intelligent solutions for real-world problems using machine learning and automation. This experience helped strengthen my problem-solving skills and deepened my understanding of building practical, scalable AI-driven solutions.",
+      "Participated in an AI-powered product innovation challenge in 2025, focusing on developing intelligent solutions for real-world problems using machine learning and automation. This experience helped strengthen my problem-solving skills and deepened my understanding of building practical, scalable AI-driven solutions.",
     tags: ["AI & ML", "Innovation", "Web App"],
   },
 ];
