@@ -60,7 +60,7 @@ const projects: Project[] = [
         workflow, better organization, and improved focus.
       </>
     ),
-    tags: ["React", "JavaScript", "Tailwind CSS", "Task Management", "Web App"],
+    tags: ["React.js", "JavaScript", "Tailwind CSS", "Productivity", "Web App"],
     sourceUrl: "https://github.com/harshbhamare15/TodoList",
     image: todolistImg.src,
   },
