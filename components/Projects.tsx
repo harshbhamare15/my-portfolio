@@ -1,9 +1,10 @@
 import React from "react";
-import { Github } from "lucide-react";
+import { Github, ExternalLink } from "lucide-react";
 import netflixImg from "./images/netflix.png";
 import spotifyImg from "./images/spotify.png";
 import speedtestImg from "./images/sppedtest.png";
 import todolistImg from "./images/todolist.png";
+import finoraImg from "./images/finora.png";
 
 interface Project {
   title: string;
@@ -16,6 +17,33 @@ interface Project {
 }
 
 const projects: Project[] = [
+  {
+    title: "Finora – Personal Finance Dashboard",
+    period: "December 2026",
+    description: (
+      <>
+        A premium dark-themed{" "}
+        <span className="text-black underline">
+          personal finance and wealth dashboard
+        </span>{" "}
+        with a Future Self Simulator that projects your net worth live as you
+        change your savings, spending and returns. It also includes an animated
+        Financial Health Score, savings goals, virtual cards with a freeze
+        option, instant chart updates when you add transactions, and a
+        downloadable PDF report, all in a responsive, user-friendly interface.
+      </>
+    ),
+    tags: [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "framer-motion",
+      "Recharts",
+    ],
+    websiteUrl: "https://finora-hub.vercel.app/",
+    sourceUrl: "https://github.com/harshbhamare15/finora-dashboard",
+    image: finoraImg.src,
+  },
   {
     title: "TodoList",
     period: "February 2024 - March 2024",
@@ -33,7 +61,7 @@ const projects: Project[] = [
         focus and task tracking.
       </>
     ),
-    tags: ["JavaScript", "React"],
+    tags: ["JavaScript", "React", "Tailwind CSS"],
     sourceUrl: "https://github.com/harshbhamare15/TodoList",
     image: todolistImg.src,
   },
@@ -77,24 +105,24 @@ const projects: Project[] = [
     sourceUrl: "https://github.com/harshbhamare15/Spotify-Clone",
     image: spotifyImg.src,
   },
-  {
-    title: "Netflix-Clone",
-    period: "February 2024 - March 2024",
-    description: (
-      <>
-        A responsive{" "}
-        <span className="text-black underline">Netflix-inspired web app</span>{" "}
-        built using HTML, CSS, and JavaScript, featuring a sleek UI and dynamic
-        movie browsing experience. It offers a clean and user-friendly
-        interface, allowing users to explore content easily with smooth
-        navigation. The design ensures a consistent and enjoyable experience
-        across different devices and screen sizes.
-      </>
-    ),
-    tags: ["HTML", "CSS", "Responsive Design"],
-    sourceUrl: "https://github.com/harshbhamare15/Netflix-Clone",
-    image: netflixImg.src,
-  },
+  // {
+  //   title: "Netflix-Clone",
+  //   period: "February 2024 - March 2024",
+  //   description: (
+  //     <>
+  //       A responsive{" "}
+  //       <span className="text-black underline">Netflix-inspired web app</span>{" "}
+  //       built using HTML, CSS, and JavaScript, featuring a sleek UI and dynamic
+  //       movie browsing experience. It offers a clean and user-friendly
+  //       interface, allowing users to explore content easily with smooth
+  //       navigation. The design ensures a consistent and enjoyable experience
+  //       across different devices and screen sizes.
+  //     </>
+  //   ),
+  //   tags: ["HTML", "CSS", "Responsive Design"],
+  //   sourceUrl: "https://github.com/harshbhamare15/Netflix-Clone",
+  //   image: netflixImg.src,
+  // },
 ];
 
 export default function Projects() {
@@ -156,6 +184,17 @@ export default function Projects() {
                   <Github size={15} />
                   Source
                 </a>
+                {project.websiteUrl && (
+                  <a
+                    href={project.websiteUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex items-center gap-1.5 border border-gray-300 text-black text-sm font-medium px-2.5 py-0.5 rounded-lg hover:bg-gray-100 transition-colors"
+                  >
+                    <ExternalLink size={15} />
+                    Live Demo
+                  </a>
+                )}
               </div>
             </div>
           </div>
